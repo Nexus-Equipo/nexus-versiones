@@ -1,6 +1,6 @@
 {
  "version": 1,
- "revisado": "2026-12-14",
+ "revisado": "2026-12-15",
  "texto": [
   {
    "model": "qwen3.6:35b",
@@ -186,6 +186,17 @@
    ]
   },
   {
+   "model": "nemotron-3.5-bolt:e4b",
+   "size_gb": 7.91,
+   "use": "asistente que lee fotos, con razonamiento y herramientas",
+   "publisher": "NVIDIA",
+   "papeles": [
+    "general",
+    "vision",
+    "rapido"
+   ]
+  },
+  {
    "model": "qwen3:8b",
    "size_gb": 5.23,
    "use": "asistente general en español, razonamiento y lectura",
@@ -262,6 +273,17 @@
    "papeles": [
     "general",
     "vision"
+   ]
+  },
+  {
+   "model": "nemotron-3.5-bolt:e2b",
+   "size_gb": 4.09,
+   "use": "asistente que lee fotos, con razonamiento y herramientas",
+   "publisher": "NVIDIA",
+   "papeles": [
+    "general",
+    "vision",
+    "rapido"
    ]
   },
   {

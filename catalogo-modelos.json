@@ -1,0 +1,355 @@
+{
+ "version": 1,
+ "revisado": "2026-12-14",
+ "texto": [
+  {
+   "model": "qwen3.6:35b",
+   "size_gb": 22.62,
+   "use": "asistente general, razonamiento y herramientas en estaciones de 32 GB",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "nemotron-3-nano:30b",
+   "size_gb": 24.27,
+   "use": "razonamiento y agentes con contexto largo",
+   "publisher": "NVIDIA",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "gemma4:31b",
+   "size_gb": 20.39,
+   "use": "análisis de textos e imágenes y conversación",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "qwen3.6:27b",
+   "size_gb": 17.77,
+   "use": "asistente general y razonamiento en tarjetas de 24 GB",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "gemma4:26b",
+   "size_gb": 18.73,
+   "use": "análisis de textos e imágenes con menos memoria",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "deepseek-r1:32b",
+   "size_gb": 19.85,
+   "use": "razonamiento paso a paso",
+   "publisher": "DeepSeek",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "qwen2.5-coder:32b",
+   "size_gb": 19.85,
+   "use": "programación en estaciones con mucha VRAM",
+   "publisher": "Alibaba",
+   "papeles": [
+    "codigo"
+   ]
+  },
+  {
+   "model": "qwen3.5:27b",
+   "size_gb": 17.48,
+   "use": "análisis multimodal complejo",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "mistral-small3.2:24b",
+   "size_gb": 15.18,
+   "use": "asistente general e imágenes",
+   "publisher": "Mistral AI",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "devstral-small-2:24b",
+   "size_gb": 15.18,
+   "use": "programación y agentes de código",
+   "publisher": "Mistral AI",
+   "papeles": [
+    "codigo",
+    "vision"
+   ]
+  },
+  {
+   "model": "gpt-oss:20b",
+   "size_gb": 13.79,
+   "use": "razonamiento y herramientas",
+   "publisher": "OpenAI",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "qwen3:14b",
+   "size_gb": 9.28,
+   "use": "código y razonamiento técnico",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "ministral-3:14b",
+   "size_gb": 9.08,
+   "use": "asistente general e imágenes",
+   "publisher": "Mistral AI",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "deepseek-r1:14b",
+   "size_gb": 8.99,
+   "use": "razonamiento paso a paso",
+   "publisher": "DeepSeek",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "size_gb": 8.99,
+   "use": "código y razonamiento técnico",
+   "publisher": "Alibaba",
+   "papeles": [
+    "codigo"
+   ]
+  },
+  {
+   "model": "gemma4:12b",
+   "size_gb": 8.02,
+   "use": "análisis de textos e imágenes en tarjetas de 12 GB",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "gemma3:12b",
+   "size_gb": 8.16,
+   "use": "análisis de textos y conversación",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "qwen3.5:9b",
+   "size_gb": 6.55,
+   "use": "análisis de imágenes, texto y herramientas",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "gemma4:e4b",
+   "size_gb": 6.58,
+   "use": "conversación y lectura con poca memoria",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "size_gb": 5.23,
+   "use": "asistente general en español, razonamiento y lectura",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "rapido"
+   ]
+  },
+  {
+   "model": "ministral-3:8b",
+   "size_gb": 6.02,
+   "use": "asistente general ligero",
+   "publisher": "Mistral AI",
+   "papeles": [
+    "general",
+    "rapido",
+    "vision"
+   ]
+  },
+  {
+   "model": "deepseek-r1:8b",
+   "size_gb": 5.23,
+   "use": "razonamiento paso a paso",
+   "publisher": "DeepSeek",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "size_gb": 4.92,
+   "use": "asistente general en tarjetas de 8 GB",
+   "publisher": "Meta",
+   "papeles": [
+    "general",
+    "rapido"
+   ]
+  },
+  {
+   "model": "qwen2.5-coder:7b",
+   "size_gb": 4.68,
+   "use": "código",
+   "publisher": "Alibaba",
+   "papeles": [
+    "codigo"
+   ]
+  },
+  {
+   "model": "gemma4:e2b",
+   "size_gb": 4.59,
+   "use": "consultas breves de texto e imágenes",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "qwen3.5:4b",
+   "size_gb": 3.32,
+   "use": "consultas multimodales con poca memoria",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "gemma3:4b",
+   "size_gb": 3.35,
+   "use": "conversación y análisis de textos",
+   "publisher": "Google",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "qwen3:4b",
+   "size_gb": 2.5,
+   "use": "asistente general ligero",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "rapido"
+   ]
+  },
+  {
+   "model": "ministral-3:3b",
+   "size_gb": 2.95,
+   "use": "consultas breves",
+   "publisher": "Mistral AI",
+   "papeles": [
+    "general",
+    "rapido",
+    "vision"
+   ]
+  },
+  {
+   "model": "nemotron-3-nano:4b",
+   "size_gb": 2.84,
+   "use": "consultas breves y clasificación",
+   "publisher": "NVIDIA",
+   "papeles": [
+    "general",
+    "rapido"
+   ]
+  },
+  {
+   "model": "qwen3.5:2b",
+   "size_gb": 2.68,
+   "use": "consultas breves de texto e imágenes",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general",
+    "vision"
+   ]
+  },
+  {
+   "model": "llama3.2:3b",
+   "size_gb": 2.02,
+   "use": "resúmenes y clasificación",
+   "publisher": "Meta",
+   "papeles": [
+    "general",
+    "rapido"
+   ]
+  },
+  {
+   "model": "qwen3:1.7b",
+   "size_gb": 1.36,
+   "use": "consultas breves",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "llama3.2:1b",
+   "size_gb": 1.32,
+   "use": "clasificación y extracción de datos",
+   "publisher": "Meta",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "gemma3:1b",
+   "size_gb": 0.81,
+   "use": "preguntas breves y resúmenes cortos",
+   "publisher": "Google",
+   "papeles": [
+    "general"
+   ]
+  },
+  {
+   "model": "qwen3:0.6b",
+   "size_gb": 0.52,
+   "use": "tareas sencillas y respuestas cortas",
+   "publisher": "Alibaba",
+   "papeles": [
+    "general"
+   ]
+  }
+ ]
+}

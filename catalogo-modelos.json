@@ -372,6 +372,42 @@
    "papeles": [
     "general"
    ]
+  },
+  {
+   "model": "hf.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:Q4_K_M",
+   "size_gb": 5.63,
+   "use": "Privado libre: conversación sin filtros, 9B con visión",
+   "publisher": "huihui-ai (mradermacher)",
+   "license": "Apache-2.0",
+   "base_model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+   "sha256": "ea1858ef4dc4b648b8dbb44612962a0333e945060dd0545ac0f28d7c4416e4b3",
+   "papeles": [
+    "libre"
+   ]
+  },
+  {
+   "model": "hf.co/mradermacher/Huihui-Qwen3.5-9B-abliterated-GGUF:IQ4_XS",
+   "size_gb": 5.11,
+   "use": "Privado libre: 9B más ligero para tarjetas de 8 GB",
+   "publisher": "huihui-ai (mradermacher)",
+   "license": "Apache-2.0",
+   "base_model": "huihui-ai/Huihui-Qwen3.5-9B-abliterated",
+   "sha256": "6c01a4bdf987e208327aa1bb3a56c9e32b05a807966aa762cc8b750eb32bc1f5",
+   "papeles": [
+    "libre"
+   ]
+  },
+  {
+   "model": "hf.co/mradermacher/Huihui-Qwen3.5-4B-abliterated-GGUF:Q4_K_M",
+   "size_gb": 2.71,
+   "use": "Privado libre: 4B para tarjetas pequeñas o solo procesador",
+   "publisher": "huihui-ai (mradermacher)",
+   "license": "Apache-2.0",
+   "base_model": "huihui-ai/Huihui-Qwen3.5-4B-abliterated",
+   "sha256": "423f10b6ec2d99c3378143d7cd3b80eb4887b3ed92103103ac59173b404f4f7c",
+   "papeles": [
+    "libre"
+   ]
   }
  ]
 }
